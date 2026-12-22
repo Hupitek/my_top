@@ -1,0 +1,13 @@
+my_top
+obj
+*.o
+libmy.a
+*.gcno
+*.gcda
+bootstrap
+unit_tests
+test_perso
+test_fonctionel.sh
+val
+temp.txt
+test-script
